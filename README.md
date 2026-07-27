@@ -17,19 +17,17 @@ El objetivo del proyecto es desarrollar una aplicación en consola que permita a
 ## Tecnologías utilizadas
 
 - **HTML5 semántico**
-- ****
+- **JavaScript**
 - **Git & GitHub**
 
 ---
 
 ## Estructura del proyecto
 
-entrega_m4/
+entrega_evaluacion_m4/
 │
 ├── index.html
 ├── script.js
-│
-├── .gitignore
 └── README.md
 
 
